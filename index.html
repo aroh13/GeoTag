@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mapping UCLA Campus</title>
+
+  <!-- Leaflet CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+
+  <!-- Custom styles -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ── Sidebar ─────────────────────────────────────────────────────────── -->
+  <div id="sidebar">
+    <img src="images/ucla.svg" alt="UCLA Logo" style="width:60%" />
+
+    <h3>Mapping UCLA Campus</h3>
+
+    <p>
+      This map highlights <strong>Royce Hall</strong>, one of UCLA's most
+      iconic buildings, along with my favorite coffee shop near campus —
+      <strong>Kerckhoff Coffee House</strong>.
+    </p>
+
+    <p>
+      UCLA is located in Westwood, Los Angeles, California. It was founded
+      in 1919 and is one of the most renowned public research universities
+      in the world.
+    </p>
+
+    <div class="legend">
+      <h4>Legend</h4>
+      <div class="legend-item">
+        <div class="legend-box" style="background:#2054A5; opacity:0.7;"></div>
+        <span>Royce Hall (Building)</span>
+      </div>
+      <div class="legend-item">
+        <div class="legend-circle" style="background:#8B4513; opacity:0.8;"></div>
+        <span>Kerckhoff Coffee House</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── Map ─────────────────────────────────────────────────────────────── -->
+  <div id="map"></div>
+
+  <!-- Leaflet JS -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+  <!-- Map setup (center + tile layer) -->
+  <script src="js/setup.js"></script>
+
+  <!-- Polygon + coffee shop -->
+  <script src="js/map.js"></script>
+
+</body>
+</html>

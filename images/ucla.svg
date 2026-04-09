@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 120" width="320" height="120">
+  <!-- UCLA wordmark in blue -->
+  <rect width="320" height="120" fill="white"/>
+  <text x="160" y="78" font-family="Georgia, serif" font-size="72" font-weight="bold"
+        fill="#2054A5" text-anchor="middle" letter-spacing="4">UCLA</text>
+  <text x="160" y="102" font-family="Georgia, serif" font-size="13"
+        fill="#2054A5" text-anchor="middle" letter-spacing="1">UNIVERSITY OF CALIFORNIA, LOS ANGELES</text>
+</svg>
